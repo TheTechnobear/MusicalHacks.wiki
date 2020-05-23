@@ -8,4 +8,4 @@ YouTube Channel : https://www.youtube.com/c/thetechnobear
 
 My intention is to have a page on this wiki for each Episode, to contain some 'extra information' or links about topics discussed, you can see these pages to the left ------>>
 
-In addition, this repo will contain example source that is featured in episodes (where applicable)
+In addition, this repo will contain example source that is featured in episodes (where applicable), click on 'Code' tab above.
