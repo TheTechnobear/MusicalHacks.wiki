@@ -21,15 +21,8 @@ In the video I show the smaller Arduinos, like the nano, but there are much bigg
 
 ### Axoloti 
 https://axoloti.com
+based on STM32F4
 
-
-
-### Alternatives
-I guess the market is quite small in this area... 
-you could use more general purpose boards, like the STM32F7 discovery, but these often lack audio hardware.
-
-probably the most interesting newcomer is Daisy by Electrosmith.
-however at time of making this video it was not yet available, But I hope to feature when I receive mine :) 
 
 # Single board computers
 
@@ -71,4 +64,20 @@ https://www.critterandguitari.com/organelle
 note: all of the above have very active communities and forums.
 these are a great place to learn more, and also to ask questions both before buying and afterwards.
 probably THE best thing about DIY is the communities, in my experience, they are full of experienced people that love to help.
+
+
+# More Alternatives...
+There are many new platforms arriving all the time, some that I didn't mention 
+
+Daisy - https://www.electro-smith.com/daisy
+Audio Board, so MCU + audio hardware
+comes in a few formats - though the target is the basic board.
+more powerful than Axoloti, since this is based on the ARM M6
+
+Elk Audio - https://elk.audio/
+Single Board Computer - rPI Hat (like PiSound/HiFiBerry)
+
+STMF32 discovery boards
+aimed at the development market - so not alot of support for 'end users' - come with screen.
+
 
