@@ -77,7 +77,7 @@ more powerful than Axoloti, since this is based on the ARM M6
 Elk Audio - https://elk.audio/
 Single Board Computer - rPI Hat (like PiSound/HiFiBerry)
 
-STMF32 discovery boards
+STMF32 discovery boards - https://www.st.com/en/evaluation-tools/32f746gdiscovery.html
 aimed at the development market - so not alot of support for 'end users' - come with screen.
 
 
