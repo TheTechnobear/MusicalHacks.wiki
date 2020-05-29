@@ -1,6 +1,11 @@
 In this episode, I build a simple step sequencer.
 I also cover a number of other important topics
 
+# Power options
+
+https://protosupplies.com/product/ywrobot-breadboard-power-supply/
+https://bastl-instruments.com/instruments/omsynth
+
 # Schematic for step sequencer
 [PDF](https://github.com/TheTechnobear/MusicalHacks/blob/master/Ep2-StepSequencer/schematic.pdf)
 ![](https://github.com/TheTechnobear/MusicalHacks/blob/master/Ep2-StepSequencer/schematic.png)
