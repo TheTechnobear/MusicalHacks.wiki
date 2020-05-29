@@ -2,8 +2,8 @@ In this episode, I build a simple step sequencer.
 I also cover a number of other important topics
 
 # Schematic for step sequencer
-
-
+[PDF ](Ep2-StepSequencer/schematic.pdf)
+![](Ep2-StepSequencer/schematic.png)
 
 # Voltage divider
 
