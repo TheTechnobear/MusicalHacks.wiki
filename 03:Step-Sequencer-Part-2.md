@@ -17,8 +17,12 @@ https://www.sparkfun.com/products/12009
 
 [using level converters](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide?_ga=2.46405920.643310621.1591287772-1425904747.1590665718)
 
+# Voltage Regulators
 
-# MCU Used
+https://en.wikipedia.org/wiki/Voltage_regulator
+
+
+# Microcontroller - MCU 
 Whilst I used an Arduino nano, any MCU could be used, including teensy.
 also something like an Axoloti could also be used.
 BUT take care of voltage levels as discussed in this episode.
