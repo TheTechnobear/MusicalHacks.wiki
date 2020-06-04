@@ -8,9 +8,14 @@ Other important topics, such as voltage supplies and protecting the MCU are also
 [PDF](https://github.com/TheTechnobear/MusicalHacks/blob/master/Ep3-StepSequencer/schematic.pdf)
 ![](https://github.com/TheTechnobear/MusicalHacks/blob/master/Ep3-StepSequencer/schematic.png)
 
-# Diode Clamp
+# Protecting MCU inputs
 
-https://en.wikipedia.org/wiki/Voltage_divider
+https://www.digikey.com/en/articles/protecting-inputs-in-digital-electronics
+
+# Level converters
+https://www.sparkfun.com/products/12009
+
+[using level converters](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide?_ga=2.46405920.643310621.1591287772-1425904747.1590665718)
 
 
 # MCU Used
