@@ -7,7 +7,7 @@ You also could use previous episode content, and get something working on a MCU 
 
 ## Code 
 you will find the code here:
-
+https://github.com/TheTechnobear/MusicalHacks/tree/master/Ep4-SubharmoicInspiration
 copy it into bela as a project called 'subharm'
 
 
