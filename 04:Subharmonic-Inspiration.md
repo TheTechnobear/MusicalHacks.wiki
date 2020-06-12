@@ -7,7 +7,9 @@ You also could use previous episode content, and get something working on a MCU 
 
 ## Code 
 you will find the code here:
+
 https://github.com/TheTechnobear/MusicalHacks/tree/master/Ep4-SubharmoicInspiration
+
 copy it into bela as a project called 'subharm'
 
 
@@ -51,6 +53,12 @@ so I was finding sometimes when I wanted to shift oscillators it would instead s
 also I did not implement 'hook' logic, this is where, when you switch modes , you don't take the immediate value, rather you way till the pots are moved to the old value. this would make the module **much** more useable... and I wish Id put it it place. (and probably will very soon)
 However, I did not because it complicates the code quite a bit, so for clarity I kept it simple.
 
+# DSP
+
+I would highly recommend Bela's recent DSP tutorial series.
+Its fantastic, even if you are not using Bela !!!
+
+https://www.youtube.com/watch?v=aVLRUyPBBJk&list=PLCrgFeG6pwQmdbB6l3ehC8oBBZbatVoz3
 
 
 
